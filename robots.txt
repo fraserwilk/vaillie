@@ -1,0 +1,5 @@
+# DRAFT: blocks indexing. At launch replace with:
+# User-agent: *
+# Allow: /
+User-agent: *
+Disallow: /
